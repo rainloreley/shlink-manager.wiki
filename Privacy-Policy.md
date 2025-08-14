@@ -1,3 +1,5 @@
+# Privacy Policy for Shlink Manager
+
 Shlink Manager does not collect any user data.
 
 The only connection to the internet takes place when communicating with the Shlink instance(s) configured by the user. The data sent might include but is not limited to:
